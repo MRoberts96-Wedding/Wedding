@@ -521,6 +521,13 @@ html { scroll-behavior: smooth; }
   font-size: 0.9rem;
 }
 
+/* The dietary note reuses the deadline style (kraft, same size) but in
+   normal sentence case — a full sentence reads better un-capitalised */
+.rsvp-note {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
 /* Big, prominent green RSVP button that opens the Google Form */
 .rsvp-button {
   display: inline-block;
